@@ -2,7 +2,7 @@
 
 ## 1. Dataset
 
-The client's three synthetic work-sample PDFs are not public, so the POC ships with three self-authored synthetic packets (`cases/`) and gold labels (`cases_gold/`), generated deterministically by `medextract/synthetic.py`. Every page is stamped `SYNTHETIC CASE | NOT REAL PHI | GENERATED FOR EVALUATION ONLY`; all names, IDs, providers and phone numbers are invented.
+The client's three synthetic work-sample PDFs are not public, so the POC ships with three self-authored synthetic packets (`cases/`), each stored beside its gold label (`cases/<case_id>.gold.json`), generated deterministically by `medextract/synthetic.py`. Every page is stamped `SYNTHETIC CASE | NOT REAL PHI | GENERATED FOR EVALUATION ONLY`; all names, IDs, providers and phone numbers are invented.
 
 | Case | Pages | Page types | Gold meds | Distractors | What it tests |
 |---|---|---:|---:|---:|---|
@@ -10,7 +10,7 @@ The client's three synthetic work-sample PDFs are not public, so the POC ships w
 | `case_02_scanned_mixed` | 6 | **scanned: 1, 2, 3, 5**; typed: 4, 6 | 7 | 2 | Vision reading of degraded scans (≈0.5–0.9° skew, contrast loss, sensor noise, fax stamp) mixed with typed pages; pharmacy "first fill" history; month-precision date (`07/2023`); same drugs repeated on 4 pages with different authority |
 | `case_03_messy_typed` | 6 | all typed | 8 | 5 | Two-column note; **superseded** 2022 med list with outdated doses; "Not documented" start date; OTC medication with no prescriber; dose-increase sentence that is not a start date; supplement, allergy, family-history, denied and never-started distractors; pharmacy summary |
 
-Gold labels (`cases_gold/<case_id>.json`) store the canonical answer for each record — medication (+ brand aliases), dose, frequency, start_date (+ precision), prescriber, page, status — plus an `excluded` list of distractor entities with the reason each must not be output. Gold values are stored in the same canonical form the pipeline produces (a test asserts this).
+Gold labels (`cases/<case_id>.gold.json`, beside the PDF) store the canonical answer for each record — medication (+ brand aliases), dose, frequency, start_date (+ precision), prescriber, page, status — plus an `excluded` list of distractor entities with the reason each must not be output. Gold values are stored in the same canonical form the pipeline produces (a test asserts this).
 
 ## 2. Scoring methodology (`medextract/evaluate.py`)
 
@@ -38,7 +38,7 @@ A gold `null` (value not documented) is correct only when the prediction is also
 - **Citation grounding** — counts per `citation_status`; `citation_verification_rate_text_pages` = verified ÷ (verified + quote_not_found).
 - **Distractor hits** — excluded entities (allergy, family history, denied, never started, supplement) that were output as medications. An exclusion entry is ignored if the same drug is also a genuine patient medication in that case (e.g. the sister's sumatriptan mention in case 2 when sumatriptan is legitimately the patient's own).
 
-Outputs: the **Evaluation** tab in the UI renders the full report live from `outputs/*/extraction.json` vs `cases_gold/` (per-case table, field accuracy, grounding counts, error explorer with per-record field errors, missing/spurious lists and distractor hits). `examples/heuristic_baseline/eval_report.json` + `.md` are a committed snapshot of the same report for the offline baseline. Reviewer edits in `review.json` are **not** scored — accuracy always reflects the model extraction.
+Outputs: the **Evaluation** tab in the UI renders the full report live from `outputs/*/extraction.json` vs the `*.gold.json` labels in `cases/` (per-case table, field accuracy, grounding counts, error explorer with per-record field errors, missing/spurious lists and distractor hits). `examples/heuristic_baseline/eval_report.json` + `.md` are a committed snapshot of the same report for the offline baseline. Reviewer edits in `review.json` are **not** scored — accuracy always reflects the model extraction.
 
 ## 3. Results
 
@@ -99,7 +99,7 @@ Everything is reproducible from the UI:
 
 1. Launch the app (`uv run python -m medextract`, or `python run.py` on locked-down machines).
 2. On the **Cases** page pick **Offline baseline ($0)** or **Claude API**, then **Run all cases** (or per-case **Run**).
-3. Open **Evaluation** — scores are recomputed live from `outputs/*/extraction.json` against `cases_gold/`; cases that have not been run are listed separately and excluded from the aggregate.
+3. Open **Evaluation** — scores are recomputed live from `outputs/*/extraction.json` against the `*.gold.json` labels in `cases/`; cases that have not been run are listed separately and excluded from the aggregate.
 4. To reset, use the trash/clear action on a case row (or delete `outputs/`), then re-run.
 
 Automated checks:
