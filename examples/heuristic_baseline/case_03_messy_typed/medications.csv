@@ -1,0 +1,9 @@
+medication,name_as_written,dose,frequency,start_date,start_date_precision,prescriber,page,status,citation_status,evidence_quote
+Tirzepatide,Tirzepatide,5 mg,once weekly,2025-04-20,day,Samuel Ortiz,1,active,verified,Medication: Tirzepatide (Mounjaro) 5 mg subcutaneously once weekly
+Metformin,Metformin,500 mg,twice daily,2019-01-15,day,Samuel Ortiz,2,active,verified,"Metformin 500 mg oral twice daily 01/15/2019 Samuel Ortiz, MD Active"
+Lisinopril,Lisinopril,10 mg,once daily,2022-02-14,day,Hannah Kim,2,active,verified,"Lisinopril 10 mg oral once daily 02/14/2022 Hannah Kim, MD Active This historical list was captured in June 2022 and is retained for record-keeping only. Doses have since changed; refer to the current medication list dated 04/02/2025."
+Insulin glargine,insulin glargine,20 units,once daily,,,,3,active,verified,insulin glargine 20 units subcutaneously once daily at
+Empagliflozin,empagliflozin,10 mg,once daily,,,,3,active,verified,empagliflozin 10 mg orally once daily
+Semaglutide,Semaglutide,0.5 mg,once weekly,,,,3,active,verified,Semaglutide 0.5 mg subcutaneously once weekly was
+Acetaminophen,acetaminophen,500 mg,,,,,3,active,verified,reports taking over-the-counter acetaminophen 500 mg every 6
+Atorvastatin,Atorvastatin,40 mg,once daily,,,Hannah Kim,4,active,verified,"Atorvastatin 40 mg oral once daily Not documented Hannah Kim, MD Active"

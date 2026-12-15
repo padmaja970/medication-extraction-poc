@@ -1,0 +1,101 @@
+{
+  "case_id": "case_02_scanned_mixed",
+  "pdf": "case_02_scanned_mixed.pdf",
+  "description": "Mixed 6-page packet: pages 1, 2, 3 and 5 are scanned images (skew, noise, fax stamp); pages 4 and 6 are typed.",
+  "patient": "Taylor R. Example (synthetic)",
+  "medications": [
+    {
+      "medication": "Erenumab",
+      "aliases": [
+        "Aimovig"
+      ],
+      "dose": "140 mg",
+      "frequency": "once monthly",
+      "start_date": "2025-05-01",
+      "start_date_precision": "day",
+      "prescriber": "Priya Raman",
+      "page": 1,
+      "status": "requested"
+    },
+    {
+      "medication": "Topiramate",
+      "aliases": [],
+      "dose": "50 mg",
+      "frequency": "twice daily",
+      "start_date": "2025-02-10",
+      "start_date_precision": "day",
+      "prescriber": "Priya Raman",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Amitriptyline",
+      "aliases": [],
+      "dose": "25 mg",
+      "frequency": "at bedtime",
+      "start_date": "2025-03-02",
+      "start_date_precision": "day",
+      "prescriber": "Priya Raman",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Sumatriptan",
+      "aliases": [],
+      "dose": "50 mg",
+      "frequency": "as needed",
+      "start_date": "2021-09-15",
+      "start_date_precision": "day",
+      "prescriber": "Priya Raman",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Ondansetron",
+      "aliases": [],
+      "dose": "4 mg",
+      "frequency": "every 8 hours as needed",
+      "start_date": "2025-02-10",
+      "start_date_precision": "day",
+      "prescriber": "Priya Raman",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Propranolol",
+      "aliases": [],
+      "dose": "40 mg",
+      "frequency": "twice daily",
+      "start_date": "2024-11-18",
+      "start_date_precision": "day",
+      "prescriber": "Daniel Cho",
+      "page": 2,
+      "status": "discontinued"
+    },
+    {
+      "medication": "Nortriptyline",
+      "aliases": [],
+      "dose": "10 mg",
+      "frequency": "at bedtime",
+      "start_date": "2023-07",
+      "start_date_precision": "month",
+      "prescriber": "Priya Raman",
+      "page": 6,
+      "status": "discontinued"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Codeine",
+      "aliases": [],
+      "reason": "allergy",
+      "page": 2
+    },
+    {
+      "name": "Sumatriptan (sister's)",
+      "aliases": [],
+      "reason": "family history mention only (same drug is legitimately the patient's elsewhere)",
+      "page": 3
+    }
+  ]
+}

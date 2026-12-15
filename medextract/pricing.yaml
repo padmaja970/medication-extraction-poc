@@ -1,0 +1,47 @@
+# Anthropic first-party API list prices, USD per 1 million tokens (cached 2026-11-03).
+# Source: Anthropic model catalogue / pricing table in the claude-api reference.
+# Update this file when prices change; cost calculations read it at runtime.
+version: "2026-11-03"
+
+models:
+  claude-opus-5-5:
+    input: 4.00
+    output: 20.00
+    cache_write_5m: 5.00     # 1.25x input
+    cache_write_1h: 8.00     # 2x input
+    cache_read: 0.20         # 0.05x input
+  claude-sonnet-5-5:
+    input: 2.00
+    output: 10.00
+    cache_write_5m: 2.50
+    cache_write_1h: 4.00
+    cache_read: 0.10
+  claude-haiku-5-5:
+    # First 100K input tokens; requests above 100K input are billed at 0.50 / 2.50.
+    # The POC's case packets are far below 100K input tokens, so the base rate applies.
+    input: 0.10
+    output: 0.50
+    cache_write_5m: 0.125
+    cache_write_1h: 0.20
+    cache_read: 0.02
+  claude-fable-5-2:
+    input: 8.00
+    output: 40.00
+    cache_write_5m: 10.00
+    cache_write_1h: 16.00
+    cache_read: 0.20
+  claude-haiku-4-5:
+    input: 1.00
+    output: 5.00
+    cache_write_5m: 1.25
+    cache_write_1h: 2.00
+    cache_read: 0.10
+
+# The offline rules-based baseline does not call any paid API.
+offline_models:
+  heuristic-rules-v1:
+    input: 0.0
+    output: 0.0
+    cache_write_5m: 0.0
+    cache_write_1h: 0.0
+    cache_read: 0.0

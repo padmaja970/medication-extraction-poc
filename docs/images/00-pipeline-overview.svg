@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" role="img" aria-label="How a case flows through MedExtract">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7b8a9c"/>
+    </marker>
+    <style>
+      .t  { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; }
+      .m  { font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+      .h1 { font-size: 19px; font-weight: 700; fill: #14395c; }
+      .sub{ font-size: 12.5px; fill: #64748b; }
+      .card-h { font-size: 13.5px; font-weight: 700; fill: #14395c; }
+      .body { font-size: 11.3px; fill: #334155; }
+      .mini-h { font-size: 11.5px; font-weight: 700; fill: #1f3348; }
+      .mini-b { font-size: 10.8px; fill: #4b5b6d; }
+      .num { font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .chip-t { font-size: 11.2px; fill: #e8f1fb; }
+      .cap { font-size: 10.5px; font-weight: 700; letter-spacing: 1.1px; fill: #9fc3e6; }
+      .teal-cap { font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #0a6c62; }
+    </style>
+  </defs>
+
+  <rect width="960" height="530" fill="#ffffff"/>
+
+  <text x="28" y="38" class="t h1">How a case flows through MedExtract</text>
+  <text x="28" y="60" class="t sub">A local web UI drives a linear pipeline: one structured-output request per case, deterministic checks in code, measured cost.</text>
+
+  <!-- Card 0: Case PDF -->
+  <rect x="24" y="92" width="118" height="184" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <g transform="translate(72,112)">
+    <path d="M0 0h20l10 10v30a2 2 0 0 1-2 2H0a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2z" fill="#e3ecf5" stroke="#14395c" stroke-width="1.6"/>
+    <path d="M20 0v10h10" fill="none" stroke="#14395c" stroke-width="1.6"/>
+    <line x1="4" y1="20" x2="22" y2="20" stroke="#14395c" stroke-width="1.6"/>
+    <line x1="4" y1="27" x2="22" y2="27" stroke="#14395c" stroke-width="1.6"/>
+  </g>
+  <text x="83" y="182" text-anchor="middle" class="t card-h">Case PDF</text>
+  <text x="83" y="199" text-anchor="middle" class="t mini-b">typed, scanned</text>
+  <text x="83" y="213" text-anchor="middle" class="t mini-b">or mixed pages</text>
+
+  <line x1="142" y1="184" x2="180" y2="184" stroke="#7b8a9c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 1: Per-page load -->
+  <rect x="184" y="92" width="178" height="184" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="205" cy="114" r="11" fill="#0d8578"/>
+  <text x="205" y="118" text-anchor="middle" class="t num">1</text>
+  <text x="223" y="119" class="t card-h">Per-page load</text>
+
+  <rect x="196" y="140" width="154" height="44" rx="8" fill="#f1f5f9" stroke="#dbe3ec"/>
+  <text x="273" y="159" text-anchor="middle" class="t mini-h">Typed page</text>
+  <text x="273" y="174" text-anchor="middle" class="t mini-b">embedded text → prompt</text>
+
+  <rect x="196" y="194" width="154" height="56" rx="8" fill="#eefaf7" stroke="#bfe5dc"/>
+  <text x="273" y="212" text-anchor="middle" class="t mini-h">Scanned page</text>
+  <text x="273" y="226" text-anchor="middle" class="t mini-b">rendered PNG · 150 dpi</text>
+  <text x="273" y="240" text-anchor="middle" class="t mini-b">→ model vision</text>
+
+  <line x1="362" y1="184" x2="402" y2="184" stroke="#7b8a9c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 2: Claude structured extraction -->
+  <rect x="406" y="92" width="206" height="184" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="427" cy="114" r="11" fill="#0d8578"/>
+  <text x="427" y="118" text-anchor="middle" class="t num">2</text>
+  <text x="445" y="119" class="t card-h">Claude extraction</text>
+  <text x="422" y="148" class="t body">• One request per case</text>
+  <text x="422" y="167" class="t body">• Claude Opus 5.5 · effort high</text>
+  <text x="422" y="186" class="t body">• JSON schema enforced by API</text>
+  <text x="422" y="205" class="t body">• Server-side refusal fallbacks</text>
+  <text x="422" y="228" class="t mini-b" font-style="italic">system rubric cached across cases</text>
+
+  <line x1="612" y1="184" x2="652" y2="184" stroke="#7b8a9c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Card 3: Deterministic checks -->
+  <rect x="656" y="92" width="280" height="184" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="677" cy="114" r="11" fill="#0d8578"/>
+  <text x="677" y="118" text-anchor="middle" class="t num">3</text>
+  <text x="695" y="119" class="t card-h">Deterministic checks</text>
+  <text x="672" y="148" class="t body">• Re-normalise dose, frequency,</text>
+  <text x="684" y="163" class="t body">start date, prescriber</text>
+  <text x="672" y="186" class="t body">• Verify evidence quote on the</text>
+  <text x="684" y="201" class="t body">cited page (text-layer pages)</text>
+  <text x="672" y="224" class="t body">• Price token usage from</text>
+  <text x="684" y="239" class="t body">pricing.yaml → cost per case</text>
+
+  <line x1="796" y1="276" x2="796" y2="312" stroke="#7b8a9c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Outputs bar -->
+  <rect x="24" y="314" width="912" height="76" rx="12" fill="#14395c"/>
+  <text x="44" y="338" class="t cap">OUTPUTS — WRITTEN TO outputs/&lt;case_id&gt;/</text>
+
+  <rect x="44" y="350" width="118" height="26" rx="13" fill="#ffffff" fill-opacity="0.13"/>
+  <text x="103" y="367" text-anchor="middle" class="m chip-t">extraction.json</text>
+
+  <rect x="172" y="350" width="132" height="26" rx="13" fill="#ffffff" fill-opacity="0.13"/>
+  <text x="238" y="367" text-anchor="middle" class="m chip-t">medications.csv</text>
+
+  <rect x="314" y="350" width="108" height="26" rx="13" fill="#ffffff" fill-opacity="0.13"/>
+  <text x="368" y="367" text-anchor="middle" class="m chip-t">review.html</text>
+
+  <rect x="432" y="350" width="108" height="26" rx="13" fill="#ffffff" fill-opacity="0.13"/>
+  <text x="486" y="367" text-anchor="middle" class="m chip-t">review.json</text>
+
+  <rect x="550" y="350" width="142" height="26" rx="13" fill="#ffffff" fill-opacity="0.13"/>
+  <text x="621" y="367" text-anchor="middle" class="m chip-t">run_summary.json</text>
+
+  <text x="710" y="367" class="t mini-b" fill="#9fc3e6">← review.json holds the human</text>
+  <text x="710" y="381" class="t mini-b" fill="#9fc3e6">   overlay; model output untouched</text>
+
+  <line x1="480" y1="390" x2="480" y2="418" stroke="#7b8a9c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Evaluation box -->
+  <rect x="24" y="422" width="912" height="84" rx="12" fill="#ecfaf6" stroke="#bfe5dc" stroke-width="1.2"/>
+  <text x="44" y="447" class="t teal-cap">EVALUATION TAB — LIVE SCORING AGAINST GOLD LABELS</text>
+  <text x="44" y="467" class="t body">Each case's extraction.json is compared with its &lt;case_id&gt;.gold.json (stored beside the PDF in cases/): precision, recall, record-exact and</text>
+  <text x="44" y="485" class="t body">end-to-end accuracy, per-field accuracy, citation grounding, distractor hits — plus measured AI cost per case. The reviewer overlay is not scored.</text>
+</svg>

@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-12-15T03:40:27+00:00",
+  "cases": {
+    "case_01_typed_clean": {
+      "case_id": "case_01_typed_clean",
+      "gold_count": 9,
+      "pred_count": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "field_accuracy": {
+        "dose": {
+          "correct": 9,
+          "total": 9,
+          "rate": 1.0
+        },
+        "frequency": {
+          "correct": 9,
+          "total": 9,
+          "rate": 1.0
+        },
+        "start_date": {
+          "correct": 9,
+          "total": 9,
+          "rate": 1.0
+        },
+        "prescriber": {
+          "correct": 8,
+          "total": 9,
+          "rate": 0.8889
+        },
+        "page": {
+          "correct": 9,
+          "total": 9,
+          "rate": 1.0
+        },
+        "status": {
+          "correct": 8,
+          "total": 9,
+          "rate": 0.8889
+        }
+      },
+      "record_exact_rate": 0.7778,
+      "end_to_end_exact_rate": 0.7778,
+      "exact_records": 7,
+      "missing": [],
+      "spurious": [],
+      "field_errors": [
+        {
+          "medication": "Adalimumab",
+          "field": "status",
+          "predicted": "active",
+          "expected": "requested"
+        },
+        {
+          "medication": "Naproxen",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Marcus Okafor"
+        }
+      ],
+      "grounding": {
+        "verified": 9,
+        "quote_not_found": 0,
+        "unverifiable_scanned": 0,
+        "page_out_of_range": 0
+      },
+      "distractor_hits": [],
+      "warnings": [],
+      "cost_usd": 0.0,
+      "provider": "heuristic",
+      "model": "heuristic-rules-v1"
+    },
+    "case_02_scanned_mixed": {
+      "case_id": "case_02_scanned_mixed",
+      "gold_count": 7,
+      "pred_count": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "field_accuracy": {
+        "dose": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "frequency": {
+          "correct": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "start_date": {
+          "correct": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "prescriber": {
+          "correct": 0,
+          "total": 4,
+          "rate": 0.0
+        },
+        "page": {
+          "correct": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "status": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "record_exact_rate": 0.0,
+      "end_to_end_exact_rate": 0.0,
+      "exact_records": 0,
+      "missing": [
+        "Erenumab",
+        "Topiramate",
+        "Amitriptyline"
+      ],
+      "spurious": [],
+      "field_errors": [
+        {
+          "medication": "Sumatriptan",
+          "field": "frequency",
+          "predicted": null,
+          "expected": "as needed"
+        },
+        {
+          "medication": "Sumatriptan",
+          "field": "start_date",
+          "predicted": "2025-03-08",
+          "expected": "2021-09-15"
+        },
+        {
+          "medication": "Sumatriptan",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Priya Raman"
+        },
+        {
+          "medication": "Sumatriptan",
+          "field": "page",
+          "predicted": 4,
+          "expected": 2
+        },
+        {
+          "medication": "Ondansetron",
+          "field": "frequency",
+          "predicted": null,
+          "expected": "every 8 hours as needed"
+        },
+        {
+          "medication": "Ondansetron",
+          "field": "start_date",
+          "predicted": "2025-03-22",
+          "expected": "2025-02-10"
+        },
+        {
+          "medication": "Ondansetron",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Priya Raman"
+        },
+        {
+          "medication": "Ondansetron",
+          "field": "page",
+          "predicted": 4,
+          "expected": 2
+        },
+        {
+          "medication": "Propranolol",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Daniel Cho"
+        },
+        {
+          "medication": "Propranolol",
+          "field": "page",
+          "predicted": 6,
+          "expected": 2
+        },
+        {
+          "medication": "Nortriptyline",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Priya Raman"
+        }
+      ],
+      "grounding": {
+        "verified": 4,
+        "quote_not_found": 0,
+        "unverifiable_scanned": 0,
+        "page_out_of_range": 0
+      },
+      "distractor_hits": [],
+      "warnings": [
+        "heuristic provider cannot read scanned pages [1, 2, 3, 5]; they were skipped (no OCR)."
+      ],
+      "cost_usd": 0.0,
+      "provider": "heuristic",
+      "model": "heuristic-rules-v1"
+    },
+    "case_03_messy_typed": {
+      "case_id": "case_03_messy_typed",
+      "gold_count": 8,
+      "pred_count": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "field_accuracy": {
+        "dose": {
+          "correct": 6,
+          "total": 8,
+          "rate": 0.75
+        },
+        "frequency": {
+          "correct": 6,
+          "total": 8,
+          "rate": 0.75
+        },
+        "start_date": {
+          "correct": 5,
+          "total": 8,
+          "rate": 0.625
+        },
+        "prescriber": {
+          "correct": 5,
+          "total": 8,
+          "rate": 0.625
+        },
+        "page": {
+          "correct": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "status": {
+          "correct": 6,
+          "total": 8,
+          "rate": 0.75
+        }
+      },
+      "record_exact_rate": 0.125,
+      "end_to_end_exact_rate": 0.125,
+      "exact_records": 1,
+      "missing": [],
+      "spurious": [],
+      "field_errors": [
+        {
+          "medication": "Tirzepatide",
+          "field": "status",
+          "predicted": "active",
+          "expected": "requested"
+        },
+        {
+          "medication": "Metformin",
+          "field": "dose",
+          "predicted": "500 mg",
+          "expected": "1000 mg"
+        },
+        {
+          "medication": "Metformin",
+          "field": "page",
+          "predicted": 2,
+          "expected": 4
+        },
+        {
+          "medication": "Insulin glargine",
+          "field": "frequency",
+          "predicted": "once daily",
+          "expected": "once daily at bedtime"
+        },
+        {
+          "medication": "Insulin glargine",
+          "field": "start_date",
+          "predicted": null,
+          "expected": "2025-03-04"
+        },
+        {
+          "medication": "Insulin glargine",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Samuel Ortiz"
+        },
+        {
+          "medication": "Insulin glargine",
+          "field": "page",
+          "predicted": 3,
+          "expected": 4
+        },
+        {
+          "medication": "Empagliflozin",
+          "field": "start_date",
+          "predicted": null,
+          "expected": "2024-07-22"
+        },
+        {
+          "medication": "Empagliflozin",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Samuel Ortiz"
+        },
+        {
+          "medication": "Empagliflozin",
+          "field": "page",
+          "predicted": 3,
+          "expected": 4
+        },
+        {
+          "medication": "Semaglutide",
+          "field": "start_date",
+          "predicted": null,
+          "expected": "2024-05-12"
+        },
+        {
+          "medication": "Semaglutide",
+          "field": "prescriber",
+          "predicted": null,
+          "expected": "Samuel Ortiz"
+        },
+        {
+          "medication": "Semaglutide",
+          "field": "page",
+          "predicted": 3,
+          "expected": 4
+        },
+        {
+          "medication": "Semaglutide",
+          "field": "status",
+          "predicted": "active",
+          "expected": "discontinued"
+        },
+        {
+          "medication": "Lisinopril",
+          "field": "dose",
+          "predicted": "10 mg",
+          "expected": "20 mg"
+        },
+        {
+          "medication": "Lisinopril",
+          "field": "page",
+          "predicted": 2,
+          "expected": 4
+        },
+        {
+          "medication": "Acetaminophen",
+          "field": "frequency",
+          "predicted": null,
+          "expected": "every 6 hours as needed"
+        }
+      ],
+      "grounding": {
+        "verified": 8,
+        "quote_not_found": 0,
+        "unverifiable_scanned": 0,
+        "page_out_of_range": 0
+      },
+      "distractor_hits": [],
+      "warnings": [],
+      "cost_usd": 0.0,
+      "provider": "heuristic",
+      "model": "heuristic-rules-v1"
+    }
+  },
+  "overall": {
+    "gold_count": 24,
+    "pred_count": 21,
+    "tp": 21,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333,
+    "field_accuracy": {
+      "dose": {
+        "correct": 19,
+        "total": 21,
+        "rate": 0.9048
+      },
+      "frequency": {
+        "correct": 17,
+        "total": 21,
+        "rate": 0.8095
+      },
+      "start_date": {
+        "correct": 16,
+        "total": 21,
+        "rate": 0.7619
+      },
+      "prescriber": {
+        "correct": 13,
+        "total": 21,
+        "rate": 0.619
+      },
+      "page": {
+        "correct": 13,
+        "total": 21,
+        "rate": 0.619
+      },
+      "status": {
+        "correct": 18,
+        "total": 21,
+        "rate": 0.8571
+      }
+    },
+    "exact_records": 8,
+    "record_exact_rate": 0.381,
+    "end_to_end_exact_rate": 0.3333,
+    "grounding": {
+      "verified": 21,
+      "quote_not_found": 0,
+      "unverifiable_scanned": 0,
+      "page_out_of_range": 0
+    },
+    "citation_verification_rate_text_pages": 1.0,
+    "distractor_hits": 0,
+    "total_cost_usd": 0.0,
+    "avg_cost_per_case_usd": 0.0
+  }
+}

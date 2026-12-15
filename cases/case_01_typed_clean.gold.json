@@ -1,0 +1,145 @@
+{
+  "case_id": "case_01_typed_clean",
+  "pdf": "case_01_typed_clean.pdf",
+  "description": "Typed, clean 5-page packet: PA request form, current medication list, progress note, prior therapy history, attestation.",
+  "patient": "Jordan A. Sample (synthetic)",
+  "medications": [
+    {
+      "medication": "Adalimumab",
+      "aliases": [
+        "Humira"
+      ],
+      "dose": "40 mg",
+      "frequency": "every 2 weeks",
+      "start_date": "2025-04-15",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 1,
+      "status": "requested"
+    },
+    {
+      "medication": "Methotrexate",
+      "aliases": [],
+      "dose": "15 mg",
+      "frequency": "once weekly",
+      "start_date": "2025-01-10",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Folic acid",
+      "aliases": [
+        "folic acid"
+      ],
+      "dose": "1 mg",
+      "frequency": "once daily",
+      "start_date": "2025-01-10",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Prednisone",
+      "aliases": [],
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2025-02-03",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Ibuprofen",
+      "aliases": [],
+      "dose": "600 mg",
+      "frequency": "every 8 hours as needed",
+      "start_date": "2025-01-10",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Lisinopril",
+      "aliases": [],
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2023-06-12",
+      "start_date_precision": "day",
+      "prescriber": "Marcus Okafor",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Atorvastatin",
+      "aliases": [],
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "start_date": "2022-09-05",
+      "start_date_precision": "day",
+      "prescriber": "Marcus Okafor",
+      "page": 2,
+      "status": "active"
+    },
+    {
+      "medication": "Hydroxychloroquine",
+      "aliases": [],
+      "dose": "400 mg",
+      "frequency": "once daily",
+      "start_date": "2023-08-14",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 4,
+      "status": "discontinued"
+    },
+    {
+      "medication": "Naproxen",
+      "aliases": [],
+      "dose": "500 mg",
+      "frequency": "twice daily",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": "Marcus Okafor",
+      "page": 4,
+      "status": "discontinued"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Sulfamethoxazole-trimethoprim",
+      "aliases": [
+        "sulfamethoxazole",
+        "trimethoprim",
+        "bactrim"
+      ],
+      "reason": "allergy",
+      "page": 2
+    },
+    {
+      "name": "Penicillin",
+      "aliases": [],
+      "reason": "allergy",
+      "page": 2
+    },
+    {
+      "name": "Opioids",
+      "aliases": [
+        "opioid"
+      ],
+      "reason": "denied by patient",
+      "page": 3
+    },
+    {
+      "name": "Herbal supplements",
+      "aliases": [
+        "herbal supplement"
+      ],
+      "reason": "denied by patient / supplement",
+      "page": 3
+    }
+  ]
+}

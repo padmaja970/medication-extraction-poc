@@ -1,0 +1,10 @@
+medication,name_as_written,dose,frequency,start_date,start_date_precision,prescriber,page,status,citation_status,evidence_quote
+Adalimumab,Adalimumab,40 mg,every 2 weeks,2025-04-15,day,Elena Vasquez,1,active,verified,Medication: Adalimumab (Humira) 40 mg subcutaneously every 2 weeks
+Methotrexate,Methotrexate,15 mg,once weekly,2025-01-10,day,Elena Vasquez,2,active,verified,"Methotrexate 15 mg oral once weekly 01/10/2025 Elena Vasquez, MD Active"
+Folic acid,Folic acid,1 mg,once daily,2025-01-10,day,Elena Vasquez,2,active,verified,"Folic acid 1 mg oral once daily 01/10/2025 Elena Vasquez, MD Active"
+Prednisone,Prednisone,10 mg,once daily,2025-02-03,day,Elena Vasquez,2,active,verified,"Prednisone 10 mg oral once daily 02/03/2025 Elena Vasquez, MD Active"
+Ibuprofen,Ibuprofen,600 mg,every 8 hours as needed,2025-01-10,day,Elena Vasquez,2,active,verified,"Ibuprofen 600 mg oral every 8 hours as needed 01/10/2025 Elena Vasquez, MD Active"
+Lisinopril,Lisinopril,10 mg,once daily,2023-06-12,day,Marcus Okafor,2,active,verified,"Lisinopril 10 mg oral once daily 06/12/2023 Marcus Okafor, MD Active"
+Atorvastatin,Atorvastatin,20 mg,at bedtime,2022-09-05,day,Marcus Okafor,2,active,verified,"Atorvastatin 20 mg oral at bedtime 09/05/2022 Marcus Okafor, MD Active"
+Naproxen,Naproxen,500 mg,twice daily,,,,4,discontinued,verified,Prior NSAID trial: Naproxen 500 mg twice daily - start date not documented;
+Hydroxychloroquine,Hydroxychloroquine,400 mg,once daily,2023-08-14,day,Elena Vasquez,4,discontinued,verified,"Hydroxychloroquine 400 mg oral once daily 08/14/2023 Elena Vasquez, MD Discontinued 12/02/2024 - inadequate response Prior NSAID trial: Naproxen 500 mg twice daily - start date not documented; discontinued in 2023 due to GI intolerance. Prescriber: Marcus Okafor, MD. No other disease-modifying thera"

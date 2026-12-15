@@ -1,0 +1,148 @@
+{
+  "case_id": "case_03_messy_typed",
+  "pdf": "case_03_messy_typed.pdf",
+  "description": "Messy typed 6-page packet: two-column notes, superseded historical med list, 'Not documented' start date, OTC medication, denial/allergy/family distractors.",
+  "patient": "Morgan L. Sample-Case (synthetic)",
+  "medications": [
+    {
+      "medication": "Tirzepatide",
+      "aliases": [
+        "Mounjaro"
+      ],
+      "dose": "5 mg",
+      "frequency": "once weekly",
+      "start_date": "2025-04-20",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 1,
+      "status": "requested"
+    },
+    {
+      "medication": "Metformin",
+      "aliases": [],
+      "dose": "1000 mg",
+      "frequency": "twice daily",
+      "start_date": "2019-01-15",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 4,
+      "status": "active"
+    },
+    {
+      "medication": "Insulin glargine",
+      "aliases": [
+        "Lantus"
+      ],
+      "dose": "20 units",
+      "frequency": "once daily at bedtime",
+      "start_date": "2025-03-04",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 4,
+      "status": "active"
+    },
+    {
+      "medication": "Empagliflozin",
+      "aliases": [
+        "Jardiance"
+      ],
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2024-07-22",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 4,
+      "status": "active"
+    },
+    {
+      "medication": "Semaglutide",
+      "aliases": [
+        "Ozempic"
+      ],
+      "dose": "0.5 mg",
+      "frequency": "once weekly",
+      "start_date": "2024-05-12",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 4,
+      "status": "discontinued"
+    },
+    {
+      "medication": "Atorvastatin",
+      "aliases": [
+        "Lipitor"
+      ],
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": "Hannah Kim",
+      "page": 4,
+      "status": "active"
+    },
+    {
+      "medication": "Lisinopril",
+      "aliases": [],
+      "dose": "20 mg",
+      "frequency": "once daily",
+      "start_date": "2022-02-14",
+      "start_date_precision": "day",
+      "prescriber": "Hannah Kim",
+      "page": 4,
+      "status": "active"
+    },
+    {
+      "medication": "Acetaminophen",
+      "aliases": [
+        "Tylenol"
+      ],
+      "dose": "500 mg",
+      "frequency": "every 6 hours as needed",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": null,
+      "page": 3,
+      "status": "active"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Penicillin",
+      "aliases": [],
+      "reason": "allergy",
+      "page": 3
+    },
+    {
+      "name": "Multivitamin",
+      "aliases": [
+        "multivitamin",
+        "vitamin"
+      ],
+      "reason": "supplement",
+      "page": 4
+    },
+    {
+      "name": "Herbal supplements",
+      "aliases": [
+        "herbal supplement"
+      ],
+      "reason": "denied / supplement",
+      "page": 3
+    },
+    {
+      "name": "Cannabis",
+      "aliases": [],
+      "reason": "denied",
+      "page": 3
+    },
+    {
+      "name": "Lisinopril/HCTZ",
+      "aliases": [
+        "lisinopril/hctz",
+        "hydrochlorothiazide"
+      ],
+      "reason": "never started",
+      "page": 6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[project]
+name = "medication-extraction-poc"
+version = "0.1.0"
+description = "Proof of concept: extract medications (dose, frequency, start date, prescriber, page) from typed and scanned case PDFs with page-level citations and per-case AI cost."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=1.0",
+    "pydantic>=2.7",
+    "pymupdf>=1.24",
+    "pyyaml>=6.0",
+]
+
+[dependency-groups]
+dev = [
+    "pillow>=10.0",
+    "pytest>=8.0",
+    "reportlab>=4.1",
+]
+
+# Flat layout: the `medextract` package lives at the repo root and is run with
+# `uv run python -m medextract ...` (no build step, no install required).
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

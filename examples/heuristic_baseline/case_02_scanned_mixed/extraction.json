@@ -1,0 +1,132 @@
+{
+  "case_id": "case_02_scanned_mixed",
+  "source_pdf": "case_02_scanned_mixed.pdf",
+  "generated_at": "2026-12-15T03:40:27+00:00",
+  "provider": "heuristic",
+  "model": "heuristic-rules-v1",
+  "prompt_version": "v1",
+  "pages": [
+    {
+      "page": 1,
+      "kind": "scanned",
+      "char_count": 0,
+      "image_width": 1275,
+      "image_height": 1650
+    },
+    {
+      "page": 2,
+      "kind": "scanned",
+      "char_count": 0,
+      "image_width": 1275,
+      "image_height": 1650
+    },
+    {
+      "page": 3,
+      "kind": "scanned",
+      "char_count": 0,
+      "image_width": 1275,
+      "image_height": 1650
+    },
+    {
+      "page": 4,
+      "kind": "text",
+      "char_count": 662,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 5,
+      "kind": "scanned",
+      "char_count": 0,
+      "image_width": 1275,
+      "image_height": 1650
+    },
+    {
+      "page": 6,
+      "kind": "text",
+      "char_count": 680,
+      "image_width": null,
+      "image_height": null
+    }
+  ],
+  "medications": [
+    {
+      "medication": "Sumatriptan",
+      "name_as_written": "Sumatriptan",
+      "dose": "50 mg",
+      "frequency": null,
+      "start_date": "2025-03-08",
+      "start_date_precision": "day",
+      "prescriber": null,
+      "page": 4,
+      "evidence_quote": "Sumatriptan 50 mg partial relief 03/08/2025",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Ondansetron",
+      "name_as_written": "Ondansetron",
+      "dose": "4 mg",
+      "frequency": null,
+      "start_date": "2025-03-22",
+      "start_date_precision": "day",
+      "prescriber": null,
+      "page": 4,
+      "evidence_quote": "Ondansetron 4 mg nausea relief 03/22/2025",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Propranolol",
+      "name_as_written": "Propranolol",
+      "dose": "40 mg",
+      "frequency": "twice daily",
+      "start_date": "2024-11-18",
+      "start_date_precision": "day",
+      "prescriber": null,
+      "page": 6,
+      "evidence_quote": "Propranolol 40 mg twice daily - trial from 11/18/2024 to 01/20/2025;",
+      "status": "discontinued",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Nortriptyline",
+      "name_as_written": "Nortriptyline",
+      "dose": "10 mg",
+      "frequency": "at bedtime",
+      "start_date": "2023-07",
+      "start_date_precision": "month",
+      "prescriber": null,
+      "page": 6,
+      "evidence_quote": "Nortriptyline 10 mg at bedtime - started 07/2023",
+      "status": "discontinued",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    }
+  ],
+  "warnings": [
+    "heuristic provider cannot read scanned pages [1, 2, 3, 5]; they were skipped (no OCR)."
+  ],
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "cost": {
+    "model": "heuristic-rules-v1",
+    "pricing_version": "2026-11-03",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_usd": 0.0,
+    "output_usd": 0.0,
+    "cache_write_usd": 0.0,
+    "cache_read_usd": 0.0,
+    "total_usd": 0.0
+  }
+}

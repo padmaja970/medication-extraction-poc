@@ -1,0 +1,193 @@
+{
+  "case_id": "case_01_typed_clean",
+  "source_pdf": "case_01_typed_clean.pdf",
+  "generated_at": "2026-12-15T03:40:26+00:00",
+  "provider": "heuristic",
+  "model": "heuristic-rules-v1",
+  "prompt_version": "v1",
+  "pages": [
+    {
+      "page": 1,
+      "kind": "text",
+      "char_count": 779,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 2,
+      "kind": "text",
+      "char_count": 958,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 3,
+      "kind": "text",
+      "char_count": 1093,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 4,
+      "kind": "text",
+      "char_count": 704,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 5,
+      "kind": "text",
+      "char_count": 604,
+      "image_width": null,
+      "image_height": null
+    }
+  ],
+  "medications": [
+    {
+      "medication": "Adalimumab",
+      "name_as_written": "Adalimumab",
+      "dose": "40 mg",
+      "frequency": "every 2 weeks",
+      "start_date": "2025-04-15",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 1,
+      "evidence_quote": "Medication: Adalimumab (Humira) 40 mg subcutaneously every 2 weeks",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Methotrexate",
+      "name_as_written": "Methotrexate",
+      "dose": "15 mg",
+      "frequency": "once weekly",
+      "start_date": "2025-01-10",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "evidence_quote": "Methotrexate 15 mg oral once weekly 01/10/2025 Elena Vasquez, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Folic acid",
+      "name_as_written": "Folic acid",
+      "dose": "1 mg",
+      "frequency": "once daily",
+      "start_date": "2025-01-10",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "evidence_quote": "Folic acid 1 mg oral once daily 01/10/2025 Elena Vasquez, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Prednisone",
+      "name_as_written": "Prednisone",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2025-02-03",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "evidence_quote": "Prednisone 10 mg oral once daily 02/03/2025 Elena Vasquez, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Ibuprofen",
+      "name_as_written": "Ibuprofen",
+      "dose": "600 mg",
+      "frequency": "every 8 hours as needed",
+      "start_date": "2025-01-10",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 2,
+      "evidence_quote": "Ibuprofen 600 mg oral every 8 hours as needed 01/10/2025 Elena Vasquez, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Lisinopril",
+      "name_as_written": "Lisinopril",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2023-06-12",
+      "start_date_precision": "day",
+      "prescriber": "Marcus Okafor",
+      "page": 2,
+      "evidence_quote": "Lisinopril 10 mg oral once daily 06/12/2023 Marcus Okafor, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Atorvastatin",
+      "name_as_written": "Atorvastatin",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "start_date": "2022-09-05",
+      "start_date_precision": "day",
+      "prescriber": "Marcus Okafor",
+      "page": 2,
+      "evidence_quote": "Atorvastatin 20 mg oral at bedtime 09/05/2022 Marcus Okafor, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Naproxen",
+      "name_as_written": "Naproxen",
+      "dose": "500 mg",
+      "frequency": "twice daily",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": null,
+      "page": 4,
+      "evidence_quote": "Prior NSAID trial: Naproxen 500 mg twice daily - start date not documented;",
+      "status": "discontinued",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Hydroxychloroquine",
+      "name_as_written": "Hydroxychloroquine",
+      "dose": "400 mg",
+      "frequency": "once daily",
+      "start_date": "2023-08-14",
+      "start_date_precision": "day",
+      "prescriber": "Elena Vasquez",
+      "page": 4,
+      "evidence_quote": "Hydroxychloroquine 400 mg oral once daily 08/14/2023 Elena Vasquez, MD Discontinued 12/02/2024 - inadequate response Prior NSAID trial: Naproxen 500 mg twice daily - start date not documented; discontinued in 2023 due to GI intolerance. Prescriber: Marcus Okafor, MD. No other disease-modifying thera",
+      "status": "discontinued",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    }
+  ],
+  "warnings": [],
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "cost": {
+    "model": "heuristic-rules-v1",
+    "pricing_version": "2026-11-03",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_usd": 0.0,
+    "output_usd": 0.0,
+    "cache_write_usd": 0.0,
+    "cache_read_usd": 0.0,
+    "total_usd": 0.0
+  }
+}

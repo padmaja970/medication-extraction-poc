@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review - case_01_typed_clean</title>
+<style>
+:root { --ink:#1c2430; --muted:#5b6675; --line:#d8dee6; --bg:#f5f7fa; --card:#ffffff;
+        --accent:#1f3a5f; --ok:#1a7f37; --okbg:#e6f4ea; --warn:#9a6700; --warnbg:#fff4d6; --info:#0b5cad; --infobg:#e7f0fb; }
+* { box-sizing: border-box; }
+body { margin:0; font: 14px/1.45 "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+header { background:var(--accent); color:#fff; padding:18px 28px; }
+header h1 { margin:0 0 4px; font-size:20px; }
+header p { margin:0; opacity:.85; font-size:13px; }
+main { max-width:1180px; margin:0 auto; padding:22px 28px 40px; }
+.tiles { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
+.tile { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 16px; min-width:150px; }
+.tile .k { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+.tile .v { font-size:22px; font-weight:600; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 0; margin-bottom:18px; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); background:#fafbfc; }
+tr:last-child td { border-bottom:none; }
+.med { font-weight:600; }
+.raw { color:var(--muted); font-size:12px; }
+.badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:600; white-space:nowrap; }
+.b-ok { background:var(--okbg); color:var(--ok); }
+.b-warn { background:var(--warnbg); color:var(--warn); }
+.b-info { background:var(--infobg); color:var(--info); }
+.quote { color:#333; font-style:italic; }
+.null { color:var(--muted); }
+ul.warnings { margin:6px 0; padding-left:22px; color:var(--warn); }
+footer { color:var(--muted); font-size:12px; margin-top:24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Medication extraction review &mdash; case_01_typed_clean</h1>
+  <p>case_01_typed_clean.pdf &middot; 5 pages (all typed text) &middot; provider: heuristic (heuristic-rules-v1) &middot; prompt v1</p>
+</header>
+<main>
+  <div class="tiles">
+    <div class="tile"><div class="k">Medications</div><div class="v">9</div></div>
+    <div class="tile"><div class="k">Citations verified</div><div class="v">9</div></div>
+    <div class="tile"><div class="k">Scanned (visual check)</div><div class="v">0</div></div>
+    <div class="tile"><div class="k">Flagged for review</div><div class="v">0</div></div>
+    <div class="tile"><div class="k">AI cost (USD)</div><div class="v">0.0000</div></div>
+  </div>
+  
+  <div class="card">
+    <table>
+      <thead><tr><th>#</th><th>Medication</th><th>Dose</th><th>Frequency</th><th>Start date</th><th>Prescriber</th><th>Page</th><th>Status</th><th>Evidence &amp; grounding</th></tr></thead>
+      <tbody><tr><td>1</td><td><span class="med">Adalimumab</span></td><td>40 mg</td><td>every 2 weeks</td><td>2025-04-15</td><td>Elena Vasquez</td><td>p. 1</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Medication: Adalimumab (Humira) 40 mg subcutaneously every 2 weeks&rdquo;</span></td></tr><tr><td>2</td><td><span class="med">Methotrexate</span></td><td>15 mg</td><td>once weekly</td><td>2025-01-10</td><td>Elena Vasquez</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Methotrexate 15 mg oral once weekly 01/10/2025 Elena Vasquez, MD Active&rdquo;</span></td></tr><tr><td>3</td><td><span class="med">Folic acid</span></td><td>1 mg</td><td>once daily</td><td>2025-01-10</td><td>Elena Vasquez</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Folic acid 1 mg oral once daily 01/10/2025 Elena Vasquez, MD Active&rdquo;</span></td></tr><tr><td>4</td><td><span class="med">Prednisone</span></td><td>10 mg</td><td>once daily</td><td>2025-02-03</td><td>Elena Vasquez</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Prednisone 10 mg oral once daily 02/03/2025 Elena Vasquez, MD Active&rdquo;</span></td></tr><tr><td>5</td><td><span class="med">Ibuprofen</span></td><td>600 mg</td><td>every 8 hours as needed</td><td>2025-01-10</td><td>Elena Vasquez</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Ibuprofen 600 mg oral every 8 hours as needed 01/10/2025 Elena Vasquez, MD Active&rdquo;</span></td></tr><tr><td>6</td><td><span class="med">Lisinopril</span></td><td>10 mg</td><td>once daily</td><td>2023-06-12</td><td>Marcus Okafor</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Lisinopril 10 mg oral once daily 06/12/2023 Marcus Okafor, MD Active&rdquo;</span></td></tr><tr><td>7</td><td><span class="med">Atorvastatin</span></td><td>20 mg</td><td>at bedtime</td><td>2022-09-05</td><td>Marcus Okafor</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Atorvastatin 20 mg oral at bedtime 09/05/2022 Marcus Okafor, MD Active&rdquo;</span></td></tr><tr><td>8</td><td><span class="med">Naproxen</span></td><td>500 mg</td><td>twice daily</td><td><span class="null">-</span></td><td><span class="null">-</span></td><td>p. 4</td><td><span class="badge b-warn">discontinued</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Prior NSAID trial: Naproxen 500 mg twice daily - start date not documented;&rdquo;</span></td></tr><tr><td>9</td><td><span class="med">Hydroxychloroquine</span></td><td>400 mg</td><td>once daily</td><td>2023-08-14</td><td>Elena Vasquez</td><td>p. 4</td><td><span class="badge b-warn">discontinued</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Hydroxychloroquine 400 mg oral once daily 08/14/2023 Elena Vasquez, MD Discontinued 12/02/2024 - inadequate response Prior NSAID trial: Naproxen 500 mg twice daily - start date not documented; discontinued in 2023 due to GI intolerance. Prescriber: Marcus Okafor, MD. No other disease-modifying thera&rdquo;</span></td></tr></tbody>
+    </table>
+  </div>
+  <footer>Generated 2026-12-15T03:40:26+00:00 &middot; tokens in 0 / out 0 &middot; pricing 2026-11-03 &middot; Synthetic / de-identified data only.</footer>
+</main>
+</body>
+</html>

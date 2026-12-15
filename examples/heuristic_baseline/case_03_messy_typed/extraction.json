@@ -1,0 +1,186 @@
+{
+  "case_id": "case_03_messy_typed",
+  "source_pdf": "case_03_messy_typed.pdf",
+  "generated_at": "2026-12-15T03:40:27+00:00",
+  "provider": "heuristic",
+  "model": "heuristic-rules-v1",
+  "prompt_version": "v1",
+  "pages": [
+    {
+      "page": 1,
+      "kind": "text",
+      "char_count": 787,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 2,
+      "kind": "text",
+      "char_count": 785,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 3,
+      "kind": "text",
+      "char_count": 1587,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 4,
+      "kind": "text",
+      "char_count": 972,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 5,
+      "kind": "text",
+      "char_count": 702,
+      "image_width": null,
+      "image_height": null
+    },
+    {
+      "page": 6,
+      "kind": "text",
+      "char_count": 745,
+      "image_width": null,
+      "image_height": null
+    }
+  ],
+  "medications": [
+    {
+      "medication": "Tirzepatide",
+      "name_as_written": "Tirzepatide",
+      "dose": "5 mg",
+      "frequency": "once weekly",
+      "start_date": "2025-04-20",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 1,
+      "evidence_quote": "Medication: Tirzepatide (Mounjaro) 5 mg subcutaneously once weekly",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Metformin",
+      "name_as_written": "Metformin",
+      "dose": "500 mg",
+      "frequency": "twice daily",
+      "start_date": "2019-01-15",
+      "start_date_precision": "day",
+      "prescriber": "Samuel Ortiz",
+      "page": 2,
+      "evidence_quote": "Metformin 500 mg oral twice daily 01/15/2019 Samuel Ortiz, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Lisinopril",
+      "name_as_written": "Lisinopril",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2022-02-14",
+      "start_date_precision": "day",
+      "prescriber": "Hannah Kim",
+      "page": 2,
+      "evidence_quote": "Lisinopril 10 mg oral once daily 02/14/2022 Hannah Kim, MD Active This historical list was captured in June 2022 and is retained for record-keeping only. Doses have since changed; refer to the current medication list dated 04/02/2025.",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Insulin glargine",
+      "name_as_written": "insulin glargine",
+      "dose": "20 units",
+      "frequency": "once daily",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": null,
+      "page": 3,
+      "evidence_quote": "insulin glargine 20 units subcutaneously once daily at",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Empagliflozin",
+      "name_as_written": "empagliflozin",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": null,
+      "page": 3,
+      "evidence_quote": "empagliflozin 10 mg orally once daily",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Semaglutide",
+      "name_as_written": "Semaglutide",
+      "dose": "0.5 mg",
+      "frequency": "once weekly",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": null,
+      "page": 3,
+      "evidence_quote": "Semaglutide 0.5 mg subcutaneously once weekly was",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Acetaminophen",
+      "name_as_written": "acetaminophen",
+      "dose": "500 mg",
+      "frequency": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": null,
+      "page": 3,
+      "evidence_quote": "reports taking over-the-counter acetaminophen 500 mg every 6",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    },
+    {
+      "medication": "Atorvastatin",
+      "name_as_written": "Atorvastatin",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "start_date": null,
+      "start_date_precision": null,
+      "prescriber": "Hannah Kim",
+      "page": 4,
+      "evidence_quote": "Atorvastatin 40 mg oral once daily Not documented Hannah Kim, MD Active",
+      "status": "active",
+      "normalisation_notes": [],
+      "citation_status": "verified"
+    }
+  ],
+  "warnings": [],
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "cost": {
+    "model": "heuristic-rules-v1",
+    "pricing_version": "2026-11-03",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_usd": 0.0,
+    "output_usd": 0.0,
+    "cache_write_usd": 0.0,
+    "cache_read_usd": 0.0,
+    "total_usd": 0.0
+  }
+}

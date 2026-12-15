@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review - case_03_messy_typed</title>
+<style>
+:root { --ink:#1c2430; --muted:#5b6675; --line:#d8dee6; --bg:#f5f7fa; --card:#ffffff;
+        --accent:#1f3a5f; --ok:#1a7f37; --okbg:#e6f4ea; --warn:#9a6700; --warnbg:#fff4d6; --info:#0b5cad; --infobg:#e7f0fb; }
+* { box-sizing: border-box; }
+body { margin:0; font: 14px/1.45 "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+header { background:var(--accent); color:#fff; padding:18px 28px; }
+header h1 { margin:0 0 4px; font-size:20px; }
+header p { margin:0; opacity:.85; font-size:13px; }
+main { max-width:1180px; margin:0 auto; padding:22px 28px 40px; }
+.tiles { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
+.tile { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 16px; min-width:150px; }
+.tile .k { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+.tile .v { font-size:22px; font-weight:600; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 0; margin-bottom:18px; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); background:#fafbfc; }
+tr:last-child td { border-bottom:none; }
+.med { font-weight:600; }
+.raw { color:var(--muted); font-size:12px; }
+.badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:600; white-space:nowrap; }
+.b-ok { background:var(--okbg); color:var(--ok); }
+.b-warn { background:var(--warnbg); color:var(--warn); }
+.b-info { background:var(--infobg); color:var(--info); }
+.quote { color:#333; font-style:italic; }
+.null { color:var(--muted); }
+ul.warnings { margin:6px 0; padding-left:22px; color:var(--warn); }
+footer { color:var(--muted); font-size:12px; margin-top:24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Medication extraction review &mdash; case_03_messy_typed</h1>
+  <p>case_03_messy_typed.pdf &middot; 6 pages (all typed text) &middot; provider: heuristic (heuristic-rules-v1) &middot; prompt v1</p>
+</header>
+<main>
+  <div class="tiles">
+    <div class="tile"><div class="k">Medications</div><div class="v">8</div></div>
+    <div class="tile"><div class="k">Citations verified</div><div class="v">8</div></div>
+    <div class="tile"><div class="k">Scanned (visual check)</div><div class="v">0</div></div>
+    <div class="tile"><div class="k">Flagged for review</div><div class="v">0</div></div>
+    <div class="tile"><div class="k">AI cost (USD)</div><div class="v">0.0000</div></div>
+  </div>
+  
+  <div class="card">
+    <table>
+      <thead><tr><th>#</th><th>Medication</th><th>Dose</th><th>Frequency</th><th>Start date</th><th>Prescriber</th><th>Page</th><th>Status</th><th>Evidence &amp; grounding</th></tr></thead>
+      <tbody><tr><td>1</td><td><span class="med">Tirzepatide</span></td><td>5 mg</td><td>once weekly</td><td>2025-04-20</td><td>Samuel Ortiz</td><td>p. 1</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Medication: Tirzepatide (Mounjaro) 5 mg subcutaneously once weekly&rdquo;</span></td></tr><tr><td>2</td><td><span class="med">Metformin</span></td><td>500 mg</td><td>twice daily</td><td>2019-01-15</td><td>Samuel Ortiz</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Metformin 500 mg oral twice daily 01/15/2019 Samuel Ortiz, MD Active&rdquo;</span></td></tr><tr><td>3</td><td><span class="med">Lisinopril</span></td><td>10 mg</td><td>once daily</td><td>2022-02-14</td><td>Hannah Kim</td><td>p. 2</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Lisinopril 10 mg oral once daily 02/14/2022 Hannah Kim, MD Active This historical list was captured in June 2022 and is retained for record-keeping only. Doses have since changed; refer to the current medication list dated 04/02/2025.&rdquo;</span></td></tr><tr><td>4</td><td><span class="med">Insulin glargine</span></td><td>20 units</td><td>once daily</td><td><span class="null">-</span></td><td><span class="null">-</span></td><td>p. 3</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;insulin glargine 20 units subcutaneously once daily at&rdquo;</span></td></tr><tr><td>5</td><td><span class="med">Empagliflozin</span></td><td>10 mg</td><td>once daily</td><td><span class="null">-</span></td><td><span class="null">-</span></td><td>p. 3</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;empagliflozin 10 mg orally once daily&rdquo;</span></td></tr><tr><td>6</td><td><span class="med">Semaglutide</span></td><td>0.5 mg</td><td>once weekly</td><td><span class="null">-</span></td><td><span class="null">-</span></td><td>p. 3</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Semaglutide 0.5 mg subcutaneously once weekly was&rdquo;</span></td></tr><tr><td>7</td><td><span class="med">Acetaminophen</span></td><td>500 mg</td><td><span class="null">-</span></td><td><span class="null">-</span></td><td><span class="null">-</span></td><td>p. 3</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;reports taking over-the-counter acetaminophen 500 mg every 6&rdquo;</span></td></tr><tr><td>8</td><td><span class="med">Atorvastatin</span></td><td>40 mg</td><td>once daily</td><td><span class="null">-</span></td><td>Hannah Kim</td><td>p. 4</td><td><span class="badge b-ok">active</span></td><td><span class="badge b-ok">verified on page text</span><br><span class="quote">&ldquo;Atorvastatin 40 mg oral once daily Not documented Hannah Kim, MD Active&rdquo;</span></td></tr></tbody>
+    </table>
+  </div>
+  <footer>Generated 2026-12-15T03:40:27+00:00 &middot; tokens in 0 / out 0 &middot; pricing 2026-11-03 &middot; Synthetic / de-identified data only.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+medication,name_as_written,dose,frequency,start_date,start_date_precision,prescriber,page,status,citation_status,evidence_quote
+Sumatriptan,Sumatriptan,50 mg,,2025-03-08,day,,4,active,verified,Sumatriptan 50 mg partial relief 03/08/2025
+Ondansetron,Ondansetron,4 mg,,2025-03-22,day,,4,active,verified,Ondansetron 4 mg nausea relief 03/22/2025
+Propranolol,Propranolol,40 mg,twice daily,2024-11-18,day,,6,discontinued,verified,Propranolol 40 mg twice daily - trial from 11/18/2024 to 01/20/2025;
+Nortriptyline,Nortriptyline,10 mg,at bedtime,2023-07,month,,6,discontinued,verified,Nortriptyline 10 mg at bedtime - started 07/2023
